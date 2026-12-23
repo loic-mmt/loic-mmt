@@ -1,4 +1,4 @@
-![C++ ASCII Art Banner](assets/banner.png)
+![C++ ASCII Art Banner](assets/banner2.png)
 
 # **Statistics & Data Science · Quantitative Finance · Machine Learning**
 
@@ -7,18 +7,18 @@
 
 ---
 
-### `~/about`
+> ### about
 
 I'm an MSc student in **Statistics and Data Science** at Université Grenoble Alpes, with an academic background in Finance.
 
-My interests lie at the intersection of **mathematics, machine learning, and financial markets**. I enjoy exploring complex problems, building models from scratch, and translating research into efficient, practical systems.
+My interests are **neural networks and statistics applied to financial markets**. I enjoy exploring complex problems, building models from scratch, and translating research into efficient, practical systems.
 
-I believe the best way to understand something is to build it, test it, and challenge its assumptions.
+I believe the best way to understand something is to build it :)
 
 
-### `~/toolkit`
+> ### toolkit
 
-**Languages:** Python · C++ · R · SQL
+**Languages:** Python · C++ · R · SQL · Julia
 
 **Machine Learning:** PyTorch · Scikit-learn · NumPy
 
@@ -26,10 +26,10 @@ I believe the best way to understand something is to build it, test it, and chal
 
 **Fields:** Statistical Modeling · Deep Learning · Quantitative Finance · Optimization
 
-### `~/connect`
+> ### connect
 
-[Tiktok](https://www.tiktok.com/@alpha.advantage) · [Linkedin](www.linkedin.com/in/loic-memeteau) · [Email](mailto:loic.memeteau@kedgebs.com)
+Feel free to add me on [Linkedin](www.linkedin.com/in/loic-memeteau) !
+
+[Email](mailto:loic.memeteau@kedgebs.com) me for any position that seems to be a fit.
 
 ---
-
-*Always learning. Always building.*
