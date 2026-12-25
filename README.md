@@ -1,4 +1,4 @@
-![C++ ASCII Art Banner](assets/banner2.png)
+![Banner](assets/github_banner.png)
 
 # **Statistics & Data Science · Quantitative Finance · Machine Learning**
 
